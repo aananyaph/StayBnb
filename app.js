@@ -68,9 +68,13 @@ const sessionOptions = {
      }
 }
 
-// app.get("/",(req,res) => {
-//     res.send("hi,i am root");
-// });
+app.get("/health", (req, res) => {
+    res.status(200).json({ status: "ok" });
+});
+
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
 
 
 
