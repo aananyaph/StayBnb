@@ -16,7 +16,6 @@ module.exports.signup=async (req,res) => {
              req.flash("error",err.message);
              return res.redirect("/signup");
          }
-           req.flash("success","welcome to wanderlust");
            res.redirect("/listings");
      });
       }
@@ -31,7 +30,6 @@ module.exports.renderLogin=(req,res) => {
 };
 
 module.exports.login=async (req,res) => {
-    req.flash("success","wlc to wanderlust");
     const redirectUrl = req.session.redirectTo || "/listings";
     delete req.session.redirectTo;
     res.redirect(redirectUrl);
