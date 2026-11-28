@@ -133,3 +133,5 @@ if (require.main === module) {
         console.log("server is listening on port 8080");
     });
 }
+
+module.exports = app;
