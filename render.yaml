@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: airbnb-clone
+    name: staybnb-portal
     runtime: node
     plan: free
     buildCommand: npm ci
